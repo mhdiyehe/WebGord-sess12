@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        p{
+            width: 60%;
+            border: 2px solid brown;
+            margin: 100px auto;
+            padding: 30px;
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            font-size: 25px;
+            >span{
+                display: block;
+                width: 100%;
+                text-align: center;
+                font-weight: bold;
+                
+            }
+            &::before{
+                content: 'before location is here!';
+                background-color: aqua;
+                color: blue;
+                font-size: 100px;
+            }
+            &::after{
+                content: 'after location is here!';
+                background-color: thistle;
+                color: rgb(105, 7, 105);
+                font-size: 100px;
+            }
+        }
+
+        body {
+            min-height: 100vh;
+            background: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <p>
+        <span>hi</span>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere laboriosam pariatur, magnam, reprehenderit et
+        qui officiis recusandae consectetur voluptatibus iste velit architecto placeat quas repudiandae rem dolor, nam
+        ipsum. Quibusdam?
+        <span>hii</span>
+    
+    </p>
+</body>
+
+</html>
